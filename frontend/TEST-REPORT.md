@@ -1,26 +1,96 @@
-# Task 4 – Secure Application Integration
 
-## Testing Report
+# TASK 5 - PRODUCTION READY CAPSTONE
+# TESTING REPORT
 
-### 1. Internship API
-- API connection successful.
-- Internship data loaded from backend.
-- Loading status displayed.
+## 1. Project Overview
 
-### 2. Application Form
-- Student name validation implemented.
-- Email validation implemented.
-- 10-digit phone validation implemented.
-- Internship selection implemented.
-- Application submitted successfully.
+Project Name: Secure Internship Portal
 
-### 3. Security
-- Helmet security headers enabled.
-- API rate limiting implemented.
+Description:
+A full-stack web application that allows students
+to view available internships and submit applications
+through a secure API.
+
+## 2. Functional Testing
+
+| Test Case | Expected Result | Status |
+|---|---|---|
+| Start Server | Server starts successfully | PASS |
+| Home API | API running message displayed | PASS |
+| Health Check | Server and database healthy | PASS |
+| View Internships | Internship list displayed | PASS |
+| Internship by ID | Internship details displayed | PASS |
+| Submit Application | Application submitted | PASS |
+
+## 3. Security Testing
+
+- Helmet security middleware enabled.
+- Rate limiting implemented.
+- Input validation implemented.
+- SQL parameterized queries used.
+- JSON request size limited to 10KB.
+
+Status: Implemented
+
+## 4. Health Check Testing
+
+Endpoint: GET /health
+
+Expected Output:
+{
+  "status": "OK",
+  "message": "Server and database are healthy"
+}
+
+Result: Successful
+
+## 5. Logging
+
+- Request method recorded.
+- Request URL recorded.
+- Date and time recorded.
+- Server errors logged.
+
+Status: Implemented
+
+## 6. Performance Testing
+
+- Pagination implemented for internship listing.
+- Maximum page limit restricted to 50 records.
 - JSON request size limited.
-- Parameterized SQL queries used.
-- Server-side validation implemented.
 
-### 4. Result
-Frontend and backend integration completed successfully.
-Application submission tested successfully.
+Status: Basic checks implemented.
+Formal load testing: Not performed.
+
+## 7. Accessibility Testing
+
+- HTML structure reviewed.
+- Form labels should be checked.
+- Keyboard navigation should be tested.
+- Mobile responsiveness should be verified.
+
+Status: Pending manual verification.
+
+## 8. Regression Testing
+
+- Home API checked.
+- Health API checked.
+- Internship API checked.
+- Application API checked.
+
+Status: Basic regression checks completed.
+
+## 9. Final Result
+
+The Secure Internship Portal API is running
+successfully on the local development environment.
+
+Health check and database connection verified.
+
+## 10. Conclusion
+
+Task 5 production readiness improvements
+have been implemented and documented.
+
+Project is ready for final review after
+remaining manual checks and deployment.
